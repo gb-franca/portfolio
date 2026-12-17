@@ -1,0 +1,43 @@
+:root {
+    color-scheme: dark;
+    --bg: #0d0f12;
+    --surface: #16191e;
+    --surface-hover: #1c2027;
+    --border: rgba(255, 255, 255, 0.1);
+    --border-amber: rgba(245, 158, 11, 0.45);
+    --text: #f3f4f6;
+    --muted: #9ca3af;
+    --amber: #f59e0b;
+    --amber-soft: rgba(245, 158, 11, 0.12);
+    --grid-dot: rgba(255, 255, 255, 0.06);
+    --spotlight-color: rgba(245, 158, 11, 0.07);
+    --portrait-start: #12151a;
+    --portrait-end: #08090b;
+    --location-bg: rgba(13, 15, 18, 0.85);
+    --chip-bg: rgba(255, 255, 255, 0.03);
+    --modal-backdrop: rgba(0, 0, 0, 0.72);
+    --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+    --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+    --radius: 12px;
+    --transition: 0.25s ease;
+}
+
+[data-theme="light"] {
+    color-scheme: light;
+    --bg: #f7f7f5;
+    --surface: #ffffff;
+    --surface-hover: #f3f0e8;
+    --border: rgba(15, 23, 42, 0.12);
+    --border-amber: rgba(180, 83, 9, 0.48);
+    --text: #1f2937;
+    --muted: #64748b;
+    --amber: #b45309;
+    --amber-soft: rgba(180, 83, 9, 0.1);
+    --grid-dot: rgba(15, 23, 42, 0.08);
+    --spotlight-color: rgba(245, 158, 11, 0.1);
+    --portrait-start: #f9fafb;
+    --portrait-end: #e5e7eb;
+    --location-bg: rgba(255, 255, 255, 0.88);
+    --chip-bg: rgba(15, 23, 42, 0.035);
+    --modal-backdrop: rgba(15, 23, 42, 0.55);
+}

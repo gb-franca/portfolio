@@ -1,0 +1,264 @@
+const CONFIG = {
+    email: "seuemail@exemplo.com", // Atualize com seu e-mail real
+    github: "https://github.com/gb-franca",
+    linkedin: "https://www.linkedin.com/in/gabriel-fran%C3%A7a-628074228/" // Atualize com seu LinkedIn
+};
+
+const I18N = {
+    pt: {
+    // Apresentação
+    availability: "Aberto a oportunidades",
+    role: "Engenheiro de Software",
+    tagline: "Curioso por natureza, encontrei na programação uma forma de transformar ideias em realidade.",
+
+    // Navegação
+    nav_about: "01. Sobre",
+    nav_exp: "02. Experiência",
+    nav_projects: "03. Projetos",
+    nav_stack: "04. Stack",
+
+    // Ações
+    copy_email: "Copiar e-mail",
+    copied: "Copiado!",
+    press_cmd: "Comandos",
+    theme_light: "Tema claro",
+    theme_dark: "Tema escuro",
+    language_action: "English",
+
+    // Sobre
+    sec_about: "01. Sobre",
+
+    about_p: "Estudo Tecnologia da Informação na UFRN e faço estágio em Engenharia de Software no Hospital Universitário Onofre Lopes (HUOL/EBSERH).",
+
+    about_p2: "Gosto de entender como as pessoas trabalham e descobrir onde uma mudança no sistema pode facilitar o dia a dia de quem o usa.",
+
+    metric_desc: "Secretário do Capítulo Estudantil da IEEE Computer Society na UFRN.",
+
+    // Interesses pessoais
+    hobbies_title: "Fora do código",
+    hobby_1: "Games",
+    hobby_2: "Cultura geek",
+    hobby_3: "Esportes",
+    hobby_4: "Café e boa comida",
+
+    // Experiência
+    sec_exp: "02. Experiência",
+    technologies_label: "Tecnologias utilizadas",
+
+    // Projetos
+    sec_projects: "03. Projetos",
+    filter_all: "Todos",
+
+    // Stack
+    sec_stack: "04. Stack",
+
+    // Modal de projetos
+    modal_problem: "Problema",
+    modal_contribution: "Minha contribuição",
+    modal_arch: "Arquitetura da solução",
+    modal_results: "Resultados e aprendizados",
+    modal_view_code: "Ver no GitHub",
+
+    // Rodapé
+    footer_text: "Desenvolvido por Gabriel França com HTML, CSS, JavaScript e algumas xícaras de café. ☕"
+    },
+
+   en: {
+    // Introduction
+    availability: "Open to opportunities",
+    role: "Software Engineer",
+    tagline: "Curious by nature, I found in programming a way to bring ideas to life.",
+
+    // Navigation
+    nav_about: "01. About",
+    nav_exp: "02. Experience",
+    nav_projects: "03. Projects",
+    nav_stack: "04. Tech Stack",
+
+    // Actions
+    copy_email: "Copy email",
+    copied: "Copied!",
+    press_cmd: "Commands",
+    theme_light: "Light mode",
+    theme_dark: "Dark mode",
+    language_action: "Português",
+
+    // About
+    sec_about: "01. About",
+
+    about_p: "I'm studying Information Technology at UFRN and working as a Software Engineering Intern at Hospital Universitário Onofre Lopes (HUOL/EBSERH).",
+
+    about_p2: "I enjoy understanding how people work and finding ways to make their everyday tasks easier through software.",
+
+    metric_desc: "Secretary of the IEEE Computer Society Student Branch Chapter at UFRN.",
+
+    // Personal interests
+    hobbies_title: "Beyond the code",
+    hobby_1: "Gaming",
+    hobby_2: "Geek culture",
+    hobby_3: "Sports",
+    hobby_4: "Coffee and good food",
+
+    // Experience
+    sec_exp: "02. Experience",
+    technologies_label: "Technologies used",
+
+    // Projects
+    sec_projects: "03. Projects",
+    filter_all: "All",
+
+    // Tech Stack
+    sec_stack: "04. Tech Stack",
+
+    // Project modal
+    modal_problem: "The problem",
+    modal_contribution: "My contribution",
+    modal_arch: "Solution architecture",
+    modal_results: "Results and lessons learned",
+    modal_view_code: "View on GitHub",
+
+    // Footer
+    footer_text: "Built by Gabriel França with HTML, CSS, JavaScript, and a few cups of coffee. ☕"
+    }
+};
+
+const EXPERIENCES = [
+    {
+        date: "Out 2026 – Atual",
+        role: {
+            pt: "Estagiário de Engenharia de Software",
+            en: "Software Engineering Intern"
+        },
+        org: "Hospital Universitário Onofre Lopes · EBSERH",
+        desc: {
+            pt: "Atuo na manutenção e evolução do AGHU (Aplicativo de Gestão para Hospitais Universitários), principal sistema de gestão hospitalar do HUOL. Também desenvolvo e mantenho aplicações web internas voltadas à otimização dos processos administrativos dos setores do hospital, utilizando PHP e Laravel com arquitetura MVC.",
+
+            en: "I work on the maintenance and enhancement of AGHU, HUOL's primary hospital management system. I also develop and maintain internal web applications designed to streamline administrative workflows across hospital departments, using PHP and Laravel with the MVC architectural pattern."
+        },
+        technologies: [
+            "PHP",
+            "Laravel",
+            "MVC",
+            "MySQL",
+            "PostgreSQL"
+        ]
+    },
+
+    {
+        date: "Mai 2026 – Nov 2026",
+        role: {
+            pt: "UI/UX Designer",
+            en: "UI/UX Designer"
+        },
+        org: "Projeto INICIA · STI/UFRN",
+        desc: {
+            pt: "Projetei interfaces para uma plataforma acadêmica desenvolvida em colaboração com a Superintendência de Tecnologia da Informação da UFRN. O projeto auxilia estudantes do BTI no planejamento semestral, reunindo informações sobre disciplinas, metodologias de ensino, critérios de avaliação e conteúdos multimídia produzidos pelos próprios professores.",
+
+            en: "Designed interfaces for an academic platform developed in collaboration with UFRN's Information Technology Department (STI). The platform helps Information Technology students plan their semesters by providing access to course information, teaching methods, assessment criteria, and multimedia resources created by faculty members."
+        },
+        technologies: [
+            "Figma",
+            "UI Design",
+            "UX Design",
+            "Prototyping"
+        ]
+    },
+
+    {
+        date: "2025 – 2026",
+        role: {
+            pt: "Desenvolvedor Web Freelancer",
+            en: "Freelance Web Developer"
+        },
+        org: "LAIRE · UFRN",
+        desc: {
+            pt: "Desenvolvi e publiquei três portais institucionais — LAIRE, RespiraSaúde e e-ASMA — utilizando WordPress e Elementor. Os projetos foram concebidos para ampliar o acesso a conteúdos científicos, materiais educativos e informações sobre saúde, aproximando a produção acadêmica da comunidade.",
+
+            en: "Developed and launched three institutional websites — LAIRE, RespiraSaúde, and e-ASMA — using WordPress and Elementor. These projects aimed to expand access to scientific content, educational resources, and health information, bringing academic research closer to the community."
+        },
+        technologies: [
+            "WordPress",
+            "Elementor"
+        ]
+    }
+];
+
+const PROJECTS = [
+    /*
+    {
+        id: "nome-do-projeto",
+        title: "Nome do Projeto",
+        category: "Tecnologia principal",
+        tags: ["Tecnologia 1", "Tecnologia 2"],
+        desc: {
+            pt: "Descrição curta do projeto.",
+            en: "Short project description."
+        },
+        problem: {
+            pt: "Qual problema o projeto resolve?",
+            en: "What problem does the project solve?"
+        },
+        solution: {
+            pt: "Como a solução foi desenvolvida?",
+            en: "How was the solution developed?"
+        },
+        arch: ["Interface", "Aplicação", "Banco de Dados"],
+        github: "https://github.com/gb-franca/nome-do-repositorio"
+    }
+    */
+];
+
+const STACK = [
+    {
+        category: { pt: "Backend", en: "Backend" },
+        items: [
+            { name: "PHP" },
+            { name: "Laravel" }
+        ]
+    },
+    {
+        category: { pt: "Front-end", en: "Front-end" },
+        items: [
+            { name: "HTML5" },
+            { name: "CSS3" },
+            { name: "JavaScript" }
+        ]
+    },
+    {
+        category: { pt: "Bancos de dados", en: "Databases" },
+        items: [
+            { name: "MySQL" },
+            { name: "PostgreSQL" }
+        ]
+    },
+    {
+        category: { pt: "CMS & Portais", en: "CMS & Websites" },
+        items: [
+            { name: "WordPress" },
+            { name: "Elementor" }
+        ]
+    },
+    {
+        category: { pt: "Design de produto", en: "Product design" },
+        items: [
+            { name: "Figma" },
+            { name: "UI Design" },
+            { name: "UX Design" },
+            { name: "Prototyping" }
+        ]
+    },
+    {
+        category: { pt: "Práticas e arquitetura", en: "Practices and architecture" },
+        items: [
+            { name: "MVC" },
+            { name: "Scrum" }
+        ]
+    },
+    {
+        category: { pt: "Ambiente e ferramentas", en: "Environment and tools" },
+        items: [
+            { name: "Git" },
+            { name: "Linux/Ubuntu" }
+        ]
+    }
+];

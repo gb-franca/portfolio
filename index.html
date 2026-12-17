@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gabriel França — Engenheiro de Software</title>
+    <meta name="description"
+        content="Portfólio de Gabriel França — Engenheiro de Software em formação focado em Backend e Arquitetura Web." />
+
+    <script>
+        try {
+            const savedTheme = localStorage.getItem("portfolio-theme");
+            if (savedTheme) document.documentElement.dataset.theme = savedTheme;
+        } catch (error) {
+            // O tema escuro padrão continua ativo se o armazenamento não estiver disponível.
+        }
+    </script>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+        rel="stylesheet" />
+
+    <!-- Devicon (Logos das Tecnologias) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+    <div id="spotlight" aria-hidden="true"></div>
+
+    <div class="layout">
+        <!-- COLUNA ESQUERDA (FIXA NO DESKTOP) -->
+        <aside class="sidebar">
+            <div>
+                <div class="portrait-card">
+                    <!-- Quando tiver a foto, descomente a linha abaixo e remova a div.portrait-placeholder -->
+                    <img src="assets/img/profile.jpeg" alt="Foto de Gabriel França" class="portrait-img" /> 
+                    <span class="location-tag">Natal, RN • BR</span>
+                </div>
+
+                <div class="availability">
+                    <span class="pulse-dot"></span>
+                    <span data-i18n="availability">Disponível para oportunidades</span>
+                </div>
+
+                <h1 class="name">Gabriel França</h1>
+                <p class="role" data-i18n="role">Engenheiro de Software</p>
+                <p class="tagline" data-i18n="tagline">Curioso por natureza, encontrei na programação uma forma de
+                    transformar ideias em realidade.</p>
+
+                <nav class="nav" aria-label="Navegação principal">
+                    <a href="#sobre" class="nav-link active" data-section="sobre">
+                        <span class="nav-line"></span>
+                        <span data-i18n="nav_about">01. Sobre</span>
+                    </a>
+                    <a href="#experiencia" class="nav-link" data-section="experiencia">
+                        <span class="nav-line"></span>
+                        <span data-i18n="nav_exp">02. Experiência</span>
+                    </a>
+                    <a href="#projetos" class="nav-link" data-section="projetos">
+                        <span class="nav-line"></span>
+                        <span data-i18n="nav_projects">03. Projetos</span>
+                    </a>
+                    <a href="#stack" class="nav-link" data-section="stack">
+                        <span class="nav-line"></span>
+                        <span data-i18n="nav_stack">04. Stack</span>
+                    </a>
+                </nav>
+            </div>
+
+            <div class="actions">
+                <a href="https://github.com/gb-franca" target="_blank" rel="noopener" class="btn">
+                    <i class="devicon-github-original"></i>
+                    <span>GitHub</span>
+                </a>
+                <a href="https://linkedin.com/in/" target="_blank" rel="noopener" class="btn" id="linkedin-link">
+                    <i class="devicon-linkedin-plain"></i>
+                    <span>LinkedIn</span>
+                </a>
+                <button type="button" class="btn" id="copy-email-btn">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="9" y="9" width="13" height="13" rx="2" />
+                        <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+                    </svg>
+                    <span id="copy-email-text" data-i18n="copy_email">Copiar E-mail</span>
+                </button>
+                <button type="button" class="btn" id="theme-toggle-btn" aria-label="Ativar tema claro">
+                    <svg id="theme-icon-sun" width="14" height="14" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <circle cx="12" cy="12" r="4" />
+                        <path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.66 6.34l1.41-1.41" />
+                    </svg>
+                    <svg id="theme-icon-moon" width="14" height="14" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" aria-hidden="true" hidden>
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79Z" />
+                    </svg>
+                    <span id="theme-toggle-text">Tema claro</span>
+                </button>
+                <button type="button" class="btn" id="language-toggle-btn" aria-label="Alterar idioma para inglês">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2" aria-hidden="true">
+                        <circle cx="12" cy="12" r="10" />
+                        <path d="M2 12h20M12 2a15.3 15.3 0 0 1 0 20M12 2a15.3 15.3 0 0 0 0 20" />
+                    </svg>
+                    <span id="language-toggle-text">English</span>
+                </button>
+            </div>
+        </aside>
+
+        <!-- COLUNA DIREITA (CONTEÚDO ROLÁVEL) -->
+        <main class="content">
+            <!-- 01. SOBRE -->
+            <section id="sobre" class="section">
+                <h2 class="section-title" data-i18n="sec_about">
+                    01. Sobre
+                </h2>
+
+                <div class="bento-grid">
+                    <div class="card bento-wide">
+                        <p class="about-text" data-i18n="about_p"></p>
+                    </div>
+
+                    <div class="card">
+                        <div class="metric">IEEE</div>
+                        <p class="metric-desc" data-i18n="metric_desc">
+                            Secretário do Capítulo Estudantil da
+                            IEEE Computer Society na UFRN.
+                        </p>
+                    </div>
+
+                    <div class="card">
+                        <div class="hobbies-title" data-i18n="hobbies_title">
+                            Fora do código
+                        </div>
+
+                        <div class="hobbies-grid">
+                            <div class="hobby-item">
+                                🎮 <span data-i18n="hobby_1"></span>
+                            </div>
+
+                            <div class="hobby-item">
+                                👾 <span data-i18n="hobby_2"></span>
+                            </div>
+
+                            <div class="hobby-item">
+                                🏀 <span data-i18n="hobby_3"></span>
+                            </div>
+
+                            <div class="hobby-item">
+                                ☕ <span data-i18n="hobby_4"></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 02. EXPERIÊNCIA -->
+            <section id="experiencia" class="section">
+                <h2 class="section-title" data-i18n="sec_exp">02. Experiência</h2>
+                <div class="exp-list" id="exp-list"></div>
+            </section>
+
+            <!-- 03. PROJETOS -->
+            <section id="projetos" class="section">
+                <h2 class="section-title" data-i18n="sec_projects">03. Projetos</h2>
+                <div class="projects-grid" id="projects-grid"></div>
+            </section>
+
+            <!-- 04. STACK -->
+            <section id="stack" class="section">
+                <h2 class="section-title" data-i18n="sec_stack">04. Stack</h2>
+                <div class="stack-grid" id="stack-grid"></div>
+            </section>
+
+            <footer class="footer">
+                <span data-i18n="footer_text">Desenvolvido por Gabriel França • HTML, CSS &amp; JS</span>
+            </footer>
+        </main>
+    </div>
+
+    <!-- MODAL DE PROJETO -->
+    <div class="modal-backdrop" id="project-modal" aria-hidden="true">
+        <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+            <div class="modal-header">
+                <div>
+                    <h3 id="modal-title"></h3>
+                    <div id="modal-tags" class="modal-tags"></div>
+                </div>
+                <button type="button" class="modal-close" id="close-project-modal" aria-label="Fechar">✕</button>
+            </div>
+            <div class="modal-body">
+                <div class="modal-block">
+                    <h4 data-i18n="modal_problem">Problema</h4>
+                    <p id="modal-problem"></p>
+                </div>
+                <div class="modal-block">
+                    <h4 data-i18n="modal_arch">Arquitetura da Solução</h4>
+                    <p id="modal-solution"></p>
+                    <div id="modal-diagram" class="arch-diagram"></div>
+                </div>
+                <div class="modal-footer">
+                    <a id="modal-github" href="#" target="_blank" rel="noopener" class="btn btn-amber">
+                        <i class="devicon-github-original"></i>
+                        <span data-i18n="modal_view_code">Ver no GitHub</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- JS -->
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
