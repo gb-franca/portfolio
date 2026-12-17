@@ -1,5 +1,5 @@
 const CONFIG = {
-    email: "seuemail@exemplo.com", // Atualize com seu e-mail real
+    email: "gabrielfranca08@gmail.com", // Atualize com seu e-mail real
     github: "https://github.com/gb-franca",
     linkedin: "https://www.linkedin.com/in/gabriel-fran%C3%A7a-628074228/" // Atualize com seu LinkedIn
 };
