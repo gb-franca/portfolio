@@ -179,6 +179,20 @@ copyBtn.addEventListener("click", copyEmail);
 
 // Modal de Projeto
 const projectModal = document.getElementById("project-modal");
+
+function updateProjectLink(elementId, url) {
+    const link = document.getElementById(elementId);
+    const hasUrl = typeof url === "string" && url.trim() !== "";
+
+    link.hidden = !hasUrl;
+
+    if (hasUrl) {
+        link.href = url;
+    } else {
+        link.removeAttribute("href");
+    }
+}
+
 function openProjectModal(id) {
     const proj = PROJECTS.find((p) => p.id === id);
     if (!proj) return;
@@ -187,7 +201,8 @@ function openProjectModal(id) {
     document.getElementById("modal-tags").textContent = proj.tags.join(" · ");
     document.getElementById("modal-problem").textContent = proj.problem[currentLang];
     document.getElementById("modal-solution").textContent = proj.solution[currentLang];
-    document.getElementById("modal-github").href = proj.github;
+    updateProjectLink("modal-website", proj.website);
+    updateProjectLink("modal-github", proj.github);
 
     document.getElementById("modal-diagram").innerHTML = proj.arch
         .map((node, i) => `
