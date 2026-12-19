@@ -184,28 +184,39 @@ const EXPERIENCES = [
 ];
 
 const PROJECTS = [
-    /*
     {
-        id: "nome-do-projeto",
-        title: "Nome do Projeto",
-        category: "Tecnologia principal",
-        tags: ["Tecnologia 1", "Tecnologia 2"],
+        id: "techx-natal-2026",
+        title: "TechX Natal 2026",
+        category: "Web",
+        tags: ["Front-end", "Landing Page", "Vercel"],
+
         desc: {
-            pt: "Descrição curta do projeto.",
-            en: "Short project description."
+            pt: "Site oficial do TechX Natal 2026, evento de tecnologia promovido pela IEEE Computer Society na UFRN, dedicado à interdisciplinaridade da Ciência de Dados.",
+
+            en: "Official website for TechX Natal 2026, a technology event organized by the IEEE Computer Society at UFRN, exploring the interdisciplinary applications of Data Science."
         },
+
         problem: {
-            pt: "Qual problema o projeto resolve?",
-            en: "What problem does the project solve?"
+            pt: "A organização do TechX Natal 2026 precisava de um canal digital que centralizasse as informações do evento, fortalecesse sua divulgação e facilitasse o acesso dos participantes às atividades, aos benefícios e às informações de participação.",
+
+            en: "The TechX Natal 2026 organizing team needed a digital platform to centralize event information, support promotional efforts, and provide participants with easy access to activities, benefits, and participation details."
         },
+
         solution: {
-            pt: "Como a solução foi desenvolvida?",
-            en: "How was the solution developed?"
+            pt: "Desenvolvi uma landing page alinhada à identidade visual do evento, estruturando as informações em seções que apresentam a proposta da edição, as atividades, os benefícios e as instituições parceiras. A interface foi pensada para proporcionar uma navegação intuitiva e destacar as principais oportunidades oferecidas aos participantes.",
+
+            en: "I developed a landing page aligned with the event's visual identity, organizing content into sections covering the event's theme, activities, benefits, and partner institutions. The interface was designed to provide intuitive navigation and highlight the main opportunities available to participants."
         },
-        arch: ["Interface", "Aplicação", "Banco de Dados"],
-        github: "https://github.com/gb-franca/nome-do-repositorio"
+
+        arch: [
+            "Web Interface",
+            "Static Assets",
+            "Vercel"
+        ],
+
+        github: null,
+        website: "https://techxnatal.vercel.app/"
     }
-    */
 ];
 
 const STACK = [
