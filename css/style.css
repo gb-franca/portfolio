@@ -593,6 +593,16 @@ body {
     color: var(--amber);
 }
 
+.modal-footer {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.modal-footer .btn[hidden] {
+    display: none;
+}
+
 /* Responsividade */
 @media (max-width: 900px) {
     .layout {
