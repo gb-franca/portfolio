@@ -58,6 +58,7 @@ const I18N = {
     modal_arch: "Arquitetura da solução",
     modal_results: "Resultados e aprendizados",
     modal_view_code: "Ver no GitHub",
+    modal_view_site: "Acessar site",
 
     // Rodapé
     footer_text: "Desenvolvido por Gabriel França com HTML, CSS, JavaScript e algumas xícaras de café. ☕"
@@ -116,6 +117,7 @@ const I18N = {
     modal_arch: "Solution architecture",
     modal_results: "Results and lessons learned",
     modal_view_code: "View on GitHub",
+    modal_view_site: "Visit website",
 
     // Footer
     footer_text: "Built by Gabriel França with HTML, CSS, JavaScript, and a few cups of coffee. ☕"
