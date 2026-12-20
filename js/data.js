@@ -16,6 +16,7 @@ const I18N = {
     nav_exp: "02. Experiência",
     nav_projects: "03. Projetos",
     nav_stack: "04. Stack",
+    nav_highlights: "05. Destaques",
 
     // Ações
     copy_email: "Copiar e-mail",
@@ -52,6 +53,10 @@ const I18N = {
     // Stack
     sec_stack: "04. Stack",
 
+    // Destaques
+    sec_highlights: "05. Destaques",
+    highlight_view_event: "Conhecer evento",
+
     // Modal de projetos
     modal_problem: "Problema",
     modal_contribution: "Minha contribuição",
@@ -75,6 +80,7 @@ const I18N = {
     nav_exp: "02. Experience",
     nav_projects: "03. Projects",
     nav_stack: "04. Tech Stack",
+    nav_highlights: "05. Highlights",
 
     // Actions
     copy_email: "Copy email",
@@ -110,6 +116,10 @@ const I18N = {
 
     // Tech Stack
     sec_stack: "04. Tech Stack",
+
+    // Highlights
+    sec_highlights: "05. Highlights",
+    highlight_view_event: "View event",
 
     // Project modal
     modal_problem: "The problem",
@@ -218,6 +228,109 @@ const PROJECTS = [
 
         github: null,
         website: "https://techxnatal.vercel.app/"
+    }
+];
+
+const HIGHLIGHTS = [
+    {
+        id: "gorn-2026",
+        title: "GO!RN 2026",
+        type: "exhibition",
+        role: {
+            pt: "Expositor",
+            en: "Exhibitor"
+        },
+        date: {
+            pt: "2026",
+            en: "2026"
+        },
+        location: "Natal, RN",
+        image: "assets/img/highlights/GORN.jpeg",
+        imagePosition: "center",
+        imageAlt: {
+            pt: "Gabriel França apresentando seu projeto no GO!RN 2026",
+            en: "Gabriel França showcasing his project at GO!RN 2026"
+        },
+        desc: {
+            pt: "Apresentei no GO!RN a solução desenvolvida com minha equipe durante o Hackathon do Sol, compartilhando com os visitantes do evento a proposta do projeto e os resultados alcançados durante a competição.",
+            en: "Showcased the solution my team and I developed during Hackathon do Sol at GO!RN, presenting our project's concept and the results achieved during the competition to event attendees."
+        },
+        website: null
+    },
+    {
+        id: "hackathon-do-sol-2026",
+        title: "Hackathon do Sol 2026",
+        type: "achievement",
+        role: {
+            pt: "Finalista",
+            en: "Finalist"
+        },
+        date: {
+            pt: "Junho de 2026",
+            en: "June 2026"
+        },
+        location: "Natal, RN",
+        image: "assets/img/highlights/finalista-hackton-sol.jpg",
+        imagePosition: "center",
+        imageAlt: {
+            pt: "Participação no Hackathon do Sol 2026",
+            en: "Participation in Hackathon do Sol 2026"
+        },
+        desc: {
+            pt: "Cheguei ao Hackathon do Sol sem equipe e saí como finalista. Durante a competição, formei um time com pessoas que acabara de conhecer e, juntos, desenvolvemos uma solução tecnológica que ficou entre as finalistas do evento.",
+            en: "I arrived at Hackathon do Sol without a team and left as a finalist. During the competition, I teamed up with people I had just met, and together we built a technology solution that reached the finals."
+        },
+        website: "https://hackathondosol.com.br/"
+    },
+    {
+        id: "techx-natal-2026",
+        title: "TechX Natal 2026",
+        type: "community",
+        role: {
+            pt: "Mestre de cerimônias",
+            en: "Master of Ceremonies"
+        },
+        date: {
+            pt: "Maio de 2026",
+            en: "May 2026"
+        },
+        location: "UFRN · Natal, RN",
+        image: "assets/img/highlights/mestre-cerimonia.jpeg",
+        imagePosition: "center",
+        imageAlt: {
+            pt: "Gabriel França como mestre de cerimônias do TechX Natal 2026",
+            en: "Gabriel França hosting TechX Natal 2026"
+        },
+        desc: {
+            pt: "Atuei como mestre de cerimônias do TechX Natal 2026, conduzindo dois dias de programação promovidos pela IEEE Computer Society. Também participei dos bastidores como desenvolvedor do site oficial do evento.",
+            en: "Served as Master of Ceremonies at TechX Natal 2026, hosting two days of activities organized by the IEEE Computer Society. I also contributed behind the scenes as the developer of the event's official website."
+        },
+        website: "https://techxnatal.vercel.app/"
+    },
+    {
+        id: "proeidi-ufrn",
+        title: "proEIDI",
+        type: "volunteering",
+        role: {
+            pt: "Monitor voluntário",
+            en: "Volunteer Teaching Assistant"
+        },
+        date: {
+            pt: "Março de 2025 – Junho 2026",
+            en: "March 2025 – June 2026"
+        },
+        location: "UFRN · Natal, RN",
+        image: "assets/img/highlights/monitor-proeidi.jpeg",
+        imagePosition: "center",
+        imageAlt: {
+            pt: "Gabriel França atuando na inclusão digital de pessoas idosas no proEIDI",
+            en: "Gabriel França supporting digital inclusion for older adults at proEIDI"
+        },
+        desc: {
+            pt: "Atuei como monitor voluntário em um projeto de extensão da UFRN dedicado à inclusão digital de pessoas idosas, auxiliando no ensino de smartphones, computação e inteligência artificial, com foco na autonomia digital dos participantes.",
+            en: "I was volunteer as a teaching assistant in a university outreach program at UFRN dedicated to digital inclusion for older adults, helping participants develop independence in using smartphones, computers, and artificial intelligence."
+        },
+        website: null
     }
 ];
 
